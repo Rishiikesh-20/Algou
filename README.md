@@ -12,3 +12,10 @@ Instead of just memorizing definitions, here is my takeaway on how these core Gi
 * **Pull Requests (PRs):** The "check my work" checkpoint. It’s where my isolated branch meets the rest of the team for code reviews, discussions, and automated tests before getting merged into the main codebase.
 * **Forks:** A way to make a completely independent copy of someone else's repository. It seems incredibly useful for contributing to open-source or just tinkering with an existing project without messing up their original work.
 * **GitHub Projects:** A built-in way to organize the chaos. By linking Issues and PRs to a Kanban board, it makes it easy to visualize exactly what is currently in progress and what needs to be picked up next.
+
+## Useful Resources
+Here are a few official references I reviewed to reinforce my understanding of these workflows:
+* [AlgoUniversity: Working with Git](https://working-with-git.netlify.app/)
+* [GitHub Docs - Hello World Tutorial](https://docs.github.com/en/get-started/quickstart/hello-world)
+* [Official Git Cheat Sheet](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
+
